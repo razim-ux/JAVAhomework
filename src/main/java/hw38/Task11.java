@@ -2,10 +2,13 @@ package hw38;
 
 public class Task11 {
     public static void main(String[] args) {
-        Publication[] item = {
+        Publication[] items = {
                 new EBook("ебук"),
                 new AudioBook("аудио")
         };
+        for(Publication publication:items){
+            System.out.println(publication.getType());
+        }
     }
 
     public static class Publication {
@@ -31,7 +34,7 @@ public class Task11 {
 
         @Override
         public String getType() {
-            return "электронная книга";
+            return "Электронная книга";
         }
     }
 
@@ -43,7 +46,7 @@ public class Task11 {
 
         @Override
         public String getType() {
-            return "аудиокнига";
+            return "Аудиокнига";
         }
     }
 
